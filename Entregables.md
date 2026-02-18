@@ -3,13 +3,13 @@
 ## 1. Archivo de Presentación de la Propuesta
 
 
-- [Descargar presentación PAGAPP](../docs/pagapp.pdf)
+- [Descargar presentación PAGAPP](/PagaApp/docs/pagapp.pdf)
 
 ---
 
 ## 2. Diagrama de Casos de Uso
 
-![Diagrama de Casos de Uso](../docs/img/casos_de_uso.png)
+![Diagrama de Casos de Uso](https://github.com/PUJ-ICM-3448/PagaApp/blob/main/docs/img/casos_de_uso.png?raw=true)
 
 
 
@@ -50,7 +50,7 @@ Las funcionalidades incluyen:
 
 ## 4. Diagrama de Clases Inicial
 
-![Diagrama de Clases](../docs/img/diagrama_de_clases.png)
+![Diagrama de Clases](https://github.com/PUJ-ICM-3448/PagaApp/blob/main/docs/img/diagrama_de_clases.png?raw=true)
 
 
 ### Descripción
