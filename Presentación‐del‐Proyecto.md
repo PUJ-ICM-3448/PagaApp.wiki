@@ -37,7 +37,7 @@ Mi nombre es Samuel Daza y soy estudiante de Ingeniería de Sistemas. Esta carre
 ---
 
 ### Sara Muñoz
-![Sara Muñoz](ruta/a/la/foto_sara.jpg)
+![Sara Muñoz](https://github.com/PUJ-ICM-3448/PagaApp/blob/main/docs/img/sara.jpeg)
 
 **Mini biografía:**  
 Interesada en análisis de requerimientos y organización del proyecto. Se enfoca en la definición de historias de usuario y cumplimiento de requisitos académicos.
