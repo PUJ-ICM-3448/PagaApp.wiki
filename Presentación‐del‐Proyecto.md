@@ -18,7 +18,7 @@ Aplicación móvil multiusuario que brinda acompañamiento financiero diario, pe
 ---
 
 ### Samuel Velandia
-![Samuel Velandia](<img src="https://github.com/PUJ-ICM-3448/PagaApp/blob/main/docs/img/yo.jpeg">)
+![Samuel Velandia](https://github.com/PUJ-ICM-3448/PagaApp/blob/main/docs/img/yo.jpeg)
 
 **Mini biografía:** 
 Estoy interesado desde pequeño en el desarrollo y diseño de videojuegos. Mi sueño es poder ser líder y director de algún videojuego en una de las grandes empresas del mercado actual, aun que si me preguntaran por cual empresa me decidiría siempre respondería VALVE. Por otro lado, me gusta mucho las novelas históricas. Me propuse como objetivo poder juntar mi pasión por los videojuegos y la historia y a partir de ello crear grandes relatos que la gente pueda llamar obras de arte.
