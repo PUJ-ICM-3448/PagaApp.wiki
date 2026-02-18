@@ -3,14 +3,10 @@
 ## Nombre del Equipo
 **NorthSoft**
 
----
-
 ## Nombre del Proyecto
 **PAGAPP**
 
 Aplicación móvil multiusuario que brinda acompañamiento financiero diario, permitiendo registrar gastos con evidencia, gestionar deudas entre usuarios, establecer metas de ahorro y ubicar cajeros o corresponsales mediante GPS.
-
----
 
 ##  Integrantes
 
@@ -44,7 +40,7 @@ Interesada en análisis de requerimientos y organización del proyecto. Se enfoc
 
 ---
 
-## 🎯 Problema que Resuelve
+## Problema que Resuelve
 
 La falta de acompañamiento financiero diario impide que las personas comprendan, controlen y mejoren el manejo de su dinero.
 
