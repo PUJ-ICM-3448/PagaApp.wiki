@@ -27,7 +27,7 @@ Estoy interesado desde pequeño en el desarrollo y diseño de videojuegos. Mi su
 ---
 
 ### Samuel Daza
-![Samuel Daza](ruta/a/la/foto_samuel_d.jpg)
+![Samuel Daza](ruta/a/la/foto_samuel_d.jpeg)
 
 **Mini biografía:**  
 
