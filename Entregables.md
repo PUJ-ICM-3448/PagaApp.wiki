@@ -3,13 +3,14 @@
 ## 1. Archivo de Presentación de la Propuesta
 
 
-- ![Descargar presentación PAGAPP](../docs/pagapp.pdf)
+- [Descargar presentación PAGAPP](../docs/pagapp.pdf)
 
 ---
 
 ## 2. Diagrama de Casos de Uso
 
-![Diagrama de Casos de Uso](../docs/img/diagrama_casos_uso.png)
+![Diagrama de Casos de Uso](../docs/img/casos_de_uso.png)
+
 
 
 ### Descripción
