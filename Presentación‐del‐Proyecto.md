@@ -13,8 +13,9 @@ Aplicación móvil multiusuario que brinda acompañamiento financiero diario, pe
 ### Thomas López
 ![Thomas López](ruta/a/la/foto_thomas.jpg)
 
-**Mini biografía:**  
-EstudioIngeniería de Sistemas y le gusta entender cómo funcionan las cosas por dentro, no solo usarlas. Le interesa el código, los algoritmos y armar proyectos completos desde cero. También tiene mente de negocio: piensa en cómo crecer, organizar y mejorar lo que ya existe. Siempre está buscando hacer las cosas mejor, más estructuradas y con visión a futuro
+**Mini biografía:**
+  
+Estudio Ingeniería de Sistemas y le gusta entender cómo funcionan las cosas por dentro, no solo usarlas. Le interesa el código, los algoritmos y armar proyectos completos desde cero. También tiene mente de negocio: piensa en cómo crecer, organizar y mejorar lo que ya existe. Siempre está buscando hacer las cosas mejor, más estructuradas y con visión a futuro
 ---
 
 ### Samuel Velandia
