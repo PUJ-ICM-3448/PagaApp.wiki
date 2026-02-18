@@ -14,7 +14,9 @@ Aplicación móvil multiusuario que brinda acompañamiento financiero diario, pe
 ![Thomas López](ruta/a/la/foto_thomas.jpg)
 
 **Mini biografía:**  
+EstudioIngeniería de Sistemas y le gusta entender cómo funcionan las cosas por dentro, no solo usarlas. Le interesa el código, los algoritmos y armar proyectos completos desde cero.
 
+También tiene mente de negocio: piensa en cómo crecer, organizar y mejorar lo que ya existe. Siempre está buscando hacer las cosas mejor, más estructuradas y con visión a futuro
 ---
 
 ### Samuel Velandia
@@ -30,7 +32,9 @@ Estoy interesado desde pequeño en el desarrollo y diseño de videojuegos. Mi su
 ![Samuel Daza](ruta/a/la/foto_samuel_d.jpeg)
 
 **Mini biografía:**  
+Mi nombre es Samuel Daza y soy estudiante de Ingeniería de Sistemas. Esta carrera me ha permitido desarrollar habilidades en tecnología, programación y resolución de problemas, áreas que me motivan a seguir aprendiendo y creciendo profesionalmente.
 
+Me considero una persona responsable y comprometida con mis estudios, siempre buscando mejorar y alcanzar nuevas metas. En mi tiempo libre disfruto practicar deporte, ya que me ayuda a mantener un equilibrio entre el cuerpo y la mente. También me gusta salir con mis amigos, compartir momentos agradables y vivir nuevas experiencias.
 ---
 
 ### Sara Muñoz
