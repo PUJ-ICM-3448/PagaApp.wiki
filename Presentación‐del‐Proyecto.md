@@ -11,7 +11,7 @@ Aplicación móvil multiusuario que brinda acompañamiento financiero diario, pe
 ##  Integrantes
 
 ### Thomas López
-![Thomas López](ruta/a/la/foto_thomas.jpg)
+![Thomas López](https://github.com/PUJ-ICM-3448/PagaApp/blob/main/docs/img/thompson.jpeg)
 
 **Mini biografía:**
 
