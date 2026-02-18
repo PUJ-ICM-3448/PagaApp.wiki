@@ -2,13 +2,15 @@
 
 ## 1. Archivo de Presentación de la Propuesta
 
-- [Descargar presentación PAGAPP](../ruta/del/archivo/PAGAPP.pdf)
+
+- ![Descargar presentación PAGAPP](../docs/pagapp.pdf)
 
 ---
 
 ## 2. Diagrama de Casos de Uso
 
-![Diagrama de Casos de Uso](ruta/a/la/imagen_casos_de_uso.png)
+![Diagrama de Casos de Uso](../docs/img/diagrama_casos_uso.png)
+
 
 ### Descripción
 El diagrama representa la interacción entre los actores principales:
@@ -47,7 +49,8 @@ Las funcionalidades incluyen:
 
 ## 4. Diagrama de Clases Inicial
 
-![Diagrama de Clases](ruta/a/la/imagen_diagrama_clases.png)
+![Diagrama de Clases](../docs/img/diagrama_de_clases.png)
+
 
 ### Descripción
 El sistema se divide en:
