@@ -3,7 +3,7 @@
 ## 1. Archivo de Presentación de la Propuesta
 
 
-- [Descargar presentación PAGAPP](/PagaApp/docs/pagapp.pdf)
+- [Descargar presentación PAGAPP](https://github.com/PUJ-ICM-3448/PagaApp/blob/main/docs/pagapp.pdf)
 
 ---
 
