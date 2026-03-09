@@ -35,21 +35,6 @@ De esta manera, la app acompaña todo el ciclo del gasto compartido hasta su cie
 
 ---
 
-## Enfoque del proyecto
-
-Para responder a las recomendaciones del profesor y acercar la propuesta a los requerimientos del proyecto, PAGAPP se acota a un núcleo funcional claro:
-
-**gestión de gastos compartidos y deudas entre usuarios**
-
-Esto significa que se dejan por fuera, como funcionalidades principales, elementos como:
-- presupuesto mensual,
-- ahorro programado,
-- seguimiento financiero personal,
-- análisis tipo “vas bien / vas mal”.
-
-Estos aspectos pueden considerarse como mejoras futuras, pero no forman parte del alcance principal del proyecto en esta entrega.
-
----
 
 ## ¿Por qué PAGAPP es multiusuario?
 
@@ -96,11 +81,10 @@ La aplicación permite visualizar:
 ### 4. Registro y confirmación de pago
 Un usuario puede marcar una deuda como pagada y adjuntar evidencia del pago si lo desea. Posteriormente, el otro usuario puede confirmar la recepción del dinero, cerrando así el ciclo de la deuda.
 
-### 5. Consulta de contexto por ubicación
-La app utiliza la ubicación del dispositivo para:
-- mostrar el contexto del lugar donde ocurrió el gasto,
-- consultar cajeros o corresponsales cercanos,
-- apoyar la experiencia del usuario al momento de pagar o registrar el gasto.
+### 5. Identificación de usuarios cercanos para gasto compartido
+La app utiliza la ubicación del dispositivo para detectar si existen amigos o contactos de la aplicación en un rango cercano al momento de registrar un gasto compartido. Con esta información, puede sugerir automáticamente posibles participantes de la cuenta y enviarles una notificación para que confirmen si hacen parte de ese gasto.
+
+Esta funcionalidad no asigna usuarios de forma automática, sino que apoya al usuario que registra el gasto, facilitando la selección de personas involucradas cuando se encuentran en un mismo lugar.
 
 ### 6. Historial de movimientos compartidos
 La aplicación guarda un historial simple de:
@@ -110,8 +94,6 @@ La aplicación guarda un historial simple de:
 - pagos confirmados.
 
 Este historial está enfocado en gastos compartidos, no en finanzas personales completas.
-
----
 
 ## Sensores y recursos del dispositivo utilizados
 
@@ -154,8 +136,6 @@ En otras palabras, PAGAPP no solo calcula cuánto debe cada usuario, sino que fa
 7. El otro usuario confirma la recepción.
 8. La deuda cambia a estado cerrada.
 9. El movimiento queda guardado en el historial.
-
----
 
 ## Alcance de esta entrega
 
