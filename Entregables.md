@@ -9,9 +9,7 @@
 
 ## 2. Diagrama de Casos de Uso
 
-![Diagrama de Casos de Uso](https://github.com/PUJ-ICM-3448/PagaApp/blob/main/docs/img/casos_de_uso.png?raw=true)
-
-
+![Diagrama de Casos de Uso](https://github.com/PUJ-ICM-3448/PagaApp/blob/main/casos%20de%20uso.png?raw=true)
 
 ### Descripción
 El diagrama representa la interacción entre los actores principales:
@@ -44,13 +42,13 @@ Las funcionalidades incluyen:
 - Como acreedor/deudor, quiero confirmar un pago, para asegurar que ambas partes estén de acuerdo.
 - Como usuario, quiero registrar un pago, para actualizar el estado de una deuda.
 - Como usuario, quiero buscar el corresponsal más cercano usando GPS y mapa, para retirar o pagar fácilmente.
-- Como usuario, quiero registrar mis gastos con evidencia, definir un presupuesto y establecer metas de ahorro, para monitorear mi desempeño financiero y mejorar mi planificación mensual.
+
 
 ---
 
 ## 4. Diagrama de Clases Inicial
 
-![Diagrama de Clases](https://github.com/PUJ-ICM-3448/PagaApp/blob/main/docs/img/diagrama_de_clases.png?raw=true)
+![Diagrama de Clases](https://github.com/PUJ-ICM-3448/PagaApp/blob/main/diagrama%20de_clases.png?raw=true)
 
 
 ### Descripción
