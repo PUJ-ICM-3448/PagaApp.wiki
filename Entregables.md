@@ -1,7 +1,8 @@
 #Entregables del Proyecto
 
-## 1. Archivo de Presentación de la Propuesta
+## 1. Archivo de Presentación de la Propuesta y mockup
 
+https://www.figma.com/make/QRpbNroi0k0FnS2Se6QjPE/Follow-these-instructions?t=yIY9YA3VJGJkjWGH-1&preview-route=%2Fhome
 
 - [Descargar presentación PAGAPP](https://github.com/PUJ-ICM-3448/PagaApp/blob/main/docs/pagapp.pdf)
 
