@@ -34,15 +34,13 @@ Las funcionalidades incluyen:
 - Buscar corresponsal cercano
 - Generar ruta
 - Recibir notificaciones
+- Entrega de dinero 
 
 ---
 
 ## 3. Historias de Usuario Iniciales
 
-- Como usuario, quiero registrar una deuda (yo debo / me deben), para tener control claro de mis gastos.
-- Como acreedor/deudor, quiero confirmar un pago, para asegurar que ambas partes estén de acuerdo.
-- Como usuario, quiero registrar un pago, para actualizar el estado de una deuda.
-- Como usuario, quiero buscar el corresponsal más cercano usando GPS y mapa, para retirar o pagar fácilmente.
+-https://github.com/PUJ-ICM-3448/PagaApp/blob/main/docs/Historias%20de%20usuario.md
 
 
 ---
@@ -52,28 +50,3 @@ Las funcionalidades incluyen:
 ![Diagrama de Clases](https://github.com/PUJ-ICM-3448/PagaApp/blob/main/diagrama%20de_clases.png?raw=true)
 
 
-### Descripción
-El sistema se divide en:
-
-**Dominio**
-- Usuario
-- Gasto
-- Deuda
-- Pago
-- MetaAhorro
-- Ubicación
-- PuntoFinanciero
-
-**Aplicación**
-- FinanzasService
-- UbicacionService
-- EvidenciaService
-
-**Infraestructura**
-- Repositorios
-- GPS Provider
-- Camera Provider
-- Integración con Firebase
-- API REST externa
-
-El diseño sigue una arquitectura modular con separación clara entre lógica de negocio, servicios y acceso a infraestructura.
